@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Eventure Co.</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap; /* Allows items to wrap to the next line */
+            padding: 0 4px;
+        }
+
+        .gallery-item {
+            flex: 25%; /* Creates four equal columns */
+            max-width: 25%;
+            padding: 0 4px;
+            margin-bottom: 8px;
+        }
+
+        .gallery-item img {
+            vertical-align: middle;
+            width: 100%;
+            height: auto;
+        }
+
+        /* Responsiveness for two columns */
+        @media screen and (max-width: 800px) {
+            .gallery-item {
+                flex: 50%;
+                max-width: 50%;
+            }
+        }
+
+        /* Responsiveness for one column */
+        @media screen and (max-width: 600px) {
+            .gallery-item {
+                flex: 100%;
+                max-width: 100%;
+            }
+        }
+    </style>
+
+    <!-- Favicon -->
+    <link rel="icon" sizes="48x48" href="icon-48.png">
+    <link rel="icon" sizes="96x96" href="icon-96.png">
+    <link rel="icon" sizes="144x144" href="icon-144.png">
+    <link rel="icon" sizes="192x192" href="icon-192.png">
+    <link rel="icon" sizes="256x256" href="icon-256.png">
+    <link rel="icon" sizes="384x384" href="icon-384.png">
+    <link rel="icon" sizes="512x512" href="icon-512.png">
+    <link rel="apple-touch-icon" sizes="57x57" href="apple-touch-icon-57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="apple-touch-icon-60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="apple-touch-icon-72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="apple-touch-icon-76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="apple-touch-icon-114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="apple-touch-icon-152.png">
+    <link rel="apple-touch-icon" sizes="167x167" href="apple-touch-icon-167.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png">
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul class="nav-bar">
+            <!-- Logo -->
+            <li class="logo">
+                <a href="">
+                    <img src="web_banner_logo.jpg" alt="The Eventure Co. Logo">
+                </a>
+            </li>
+
+            <!-- Nav Links -->
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="WhoWeAre.html">Who We Are</a></li>
+            <li><a href="OurStory.html">Our Story</a></li>
+            <li><a href="PaymentOptions.html">Payment Options</a></li>
+            <li><a></a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <h1>Discover the Art of Connection</h1>
+        <p>Where Creativity, Connection, and Adventure Meet</p>
+        <a href="OurStory.html" class="cta-button">Learn More</a>
+    </section>
+    <div class="gallery-container">
+        <div class="gallery-item wide">
+            <img src="Logo.jpg" alt="" height="100">
+        </div>
+        <div class="gallery-item">
+            <img src="Logo.jpg" alt="" height="100">
+        </div>
+        <div class="gallery-item tall">
+            <img src="Logo.jpg" alt="" height="100">
+        </div>
+        <div class="gallery-item">
+            <img src="Logo.jpg" alt="" height="100">
+        </div>
+        <div class="gallery-item">
+            <img src="Logo.jpg" alt="" height="100">
+        </div>
+        <div class="gallery-item wide">
+            <img src="Logo.jpg" alt="" height="100">
+        </div>
+        <div class="gallery-item">
+            <img src="Logo.jpg" alt="" height="100">
+        </div>
+        <div class="gallery-item wide">
+            <img src="Logo.jpg" alt="" height="100">
+        </div>
+    </div>
+</main>
+
+<footer>
+    <label for="emailOptions">Contact Our Team</label>
+
+    <div class="dropdown-wrapper">
+        <select id="emailOptions" aria-label="Contact options" onchange="sendEmail(this.value)">
+            <option value="" disabled selected>How can we help?</option>
+            <option value="Request%20Information">Request Information</option>
+            <option value="Book%20a%20Private%20Party">Book a Private Party</option>
+            <option value="Payments%20and%20Fees">Payments and Fees</option>
+        </select>
+    </div>
+    <p>&copy; 2025 The Eventure Company</p>
+
+</footer>
+
+<script src="script.js">
+</script>
+
+</body>
+</html>

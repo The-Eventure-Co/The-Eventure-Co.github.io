@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Eventure Co.</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" sizes="48x48" href="icon-48.png">
+    <link rel="icon" sizes="96x96" href="icon-96.png">
+    <link rel="icon" sizes="144x144" href="icon-144.png">
+    <link rel="icon" sizes="192x192" href="icon-192.png">
+    <link rel="icon" sizes="256x256" href="icon-256.png">
+    <link rel="icon" sizes="384x384" href="icon-384.png">
+    <link rel="icon" sizes="512x512" href="icon-512.png">
+    <link rel="apple-touch-icon" sizes="57x57" href="apple-touch-icon-57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="apple-touch-icon-60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="apple-touch-icon-72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="apple-touch-icon-76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="apple-touch-icon-114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="apple-touch-icon-152.png">
+    <link rel="apple-touch-icon" sizes="167x167" href="apple-touch-icon-167.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png">
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul class="nav-bar">
+            <!-- Logo -->
+            <li class="logo">
+                <a href="">
+                    <img src="web_banner_logo.jpg" alt="The Eventure Co. Logo">
+                </a>
+            </li>
+
+            <!-- Nav Links -->
+            <li><a href="index.html">Home</a></li>
+            <li><a href="WhoWeAre.html" class="active">Who We Are</a></li>
+            <li><a href="OurStory.html">Our Story</a></li>
+            <li><a href="PaymentOptions.html">Payment Options</a></li>
+            <li><a></a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <div class="flex-container">
+    <div id="Mission">
+    <h1>Mission Statement</h1>
+    <p>
+        &nbsp;&nbsp;&nbsp;&nbsp;The Eventure Co. brings people together through creative, active, and meaningful experiences. <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;We empower individuals of all ages to learn new skills, explore their interests, and build <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;community through art, movement, and play. Our mission is to create a welcoming space where <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;curiosity is encouraged, creativity is celebrated, and everyone feels supported as they try <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;something new.
+    </p>
+    </div>
+    <div id="Vision">
+    <h1>Vision Statement</h1>
+    <p>
+        &nbsp;&nbsp;&nbsp;&nbsp;Our vision is to become a vibrant community hub where creativity thrives, friendships grow, and <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;every person feels inspired to live a more connected, joyful, and purposeful life. We imagine a <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;place where generations come together, talents are discovered, and everyday moments turn <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;into lasting memories through shared experiences. By encouraging a spirit of learning, laughter, <br>
+        &nbsp;&nbsp;&nbsp;&nbsp;and belonging, we aim to enrich the community for years to come.
+    </p>
+    </div>
+    </div>
+    <h1 style="padding: 10px; text-align: center;">Core Values</h1>
+    <div class="container">
+    <div id="creativity">
+    <h2>1. Creativity</h2>
+    <p>
+        We celebrate imagination, self-expression, and the joy of making something new. 
+        Every person is encouraged to explore, experiment, and grow in their own creative way.
+    </p>
+    </div>
+    <div id="community">
+    <h2>2. Community</h2>
+    <p>
+        We believe in the power of shared experiences. Our space brings people together, builds 
+        friendships, and strengthens the bonds that make a community feel like home.
+    </p>
+    </div>
+    <div id="learning">
+    <h2>3. Learning</h2>
+    <p>
+        We value curiosity and lifelong growth. Whether someone is picking up on a skill for the first 
+        time or refining a talent, we provide a supportive environment where learning is encouraged at every age.
+    </p>
+    </div>
+    <div id="inclusion">
+    <h2>4. Inclusion</h2>
+    <p>
+        Everyone is welcome here. We create a place where people of all backgrounds, abilities, 
+        and generations feel seen, valued, and comfortable participating.
+    </p>
+    </div>
+    <div id="playfulness">
+    <h2>5. Playfulness</h2>
+    <p>
+        We embrace fun and lightheartedness. From arts and games to music and movement, we 
+        believe joy should be part of the learning process.
+    </p>
+    </div>
+    <div id="connection">
+    <h2>6. Connection</h2>
+    <p>
+        We promote meaningful interactions—between individuals, families, and generations.
+        Our activities are designed to inspire conversations, collaboration, and lasting memories.  
+    </p>
+    </div>
+    <div id="excellence">
+    <h2>7. Excellence</h2>
+    <p>
+        We commit to high-quality programming, thoughtful design,
+        and a space that reflects care, professionalism, and creativity.
+    </p>
+    </div>
+    </div>
+</main>
+
+<footer>
+    <label for="emailOptions">Contact Our Team</label>
+
+    <div class="dropdown-wrapper">
+        <select id="emailOptions" aria-label="Contact options" onchange="sendEmail(this.value)">
+            <option value="" disabled selected>How can we help?</option>
+            <option value="Request%20Information">Request Information</option>
+            <option value="Book%20a%20Private%20Party">Book a Private Party</option>
+            <option value="Payments%20and%20Fees">Payments and Fees</option>
+        </select>
+    </div>
+    <p>&copy; 2025 The Eventure Company</p>
+</footer>
+
+<script src="script.js">
+</script>
+
+</body>
+</html>

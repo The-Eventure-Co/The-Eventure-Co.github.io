@@ -1,0 +1,33 @@
+/* OurStory.css - Option 1 */
+main {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 20px;
+    line-height: 1.8;
+    color: #333;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+main h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #1A3234;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+main p {
+    font-size: 1.15rem;
+    margin-bottom: 25px;
+    text-align: justify;
+    color: #444;
+}
+
+/* Emphasize the mission statement at the end */
+main p:last-of-type {
+    border-top: 2px solid #f0f0f0;
+    padding-top: 30px;
+    font-style: italic;
+    text-align: center;
+}

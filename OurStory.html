@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Eventure Co.</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="OurStory.css">
+
+    <!-- Favicon -->
+    <link rel="icon" sizes="48x48" href="icon-48.png">
+    <link rel="icon" sizes="96x96" href="icon-96.png">
+    <link rel="icon" sizes="144x144" href="icon-144.png">
+    <link rel="icon" sizes="192x192" href="icon-192.png">
+    <link rel="icon" sizes="256x256" href="icon-256.png">
+    <link rel="icon" sizes="384x384" href="icon-384.png">
+    <link rel="icon" sizes="512x512" href="icon-512.png">
+    <link rel="apple-touch-icon" sizes="57x57" href="apple-touch-icon-57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="apple-touch-icon-60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="apple-touch-icon-72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="apple-touch-icon-76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="apple-touch-icon-114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="apple-touch-icon-152.png">
+    <link rel="apple-touch-icon" sizes="167x167" href="apple-touch-icon-167.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png">
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul class="nav-bar">
+            <!-- Logo -->
+            <li class="logo">
+                <a href="">
+                    <img src="web_banner_logo.jpg" alt="The Eventure Co. Logo">
+                </a>
+            </li>
+
+            <!-- Nav Links -->
+            <li><a href="index.html">Home</a></li>
+            <li><a href="WhoWeAre.html">Who We Are</a></li>
+            <li><a href="OurStory.html" class="active">Our Story</a></li>
+            <li><a href="PaymentOptions.html">Payment Options</a></li>
+            <li><a></a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Brand Story</h1>
+    <p>
+        The Eventure Company began with a simple belief: that people thrive when they’re given space 
+        to create, connect, and play. In a world that often feels rushed and disconnected, we wanted to 
+        build a place where community could slow down long enough to rediscover joy, through art, 
+        movement, learning, and shared experiences.
+        What started as an idea for art classes soon grew into something bigger. We saw the power of 
+        bringing people of all ages together, whether through painting, crafting, music, games, or 
+        theater. We watched friendships form, confidence bloom, and families bond over activities they 
+        didn’t even know they’d love. It became clear that this wasn’t just about teaching skills, it was 
+        about creating moments that matter.
+        The Eventure Company is designed to be a welcoming hub where creativity feels accessible, 
+        curiosity is encouraged, and everyone has a place at the table. Our programs are intentionally 
+        crafted to spark inspiration, invite laughter, and give people opportunities to grow, not just in 
+        what they can do, but in how they connect with others.
+        Here, every class, event, and activity is an invitation:
+        to try something new,
+        to meet someone unexpected,
+        to rediscover a part of yourself,
+        and to experience the magic that happens when community comes together.
+        This is more than an event center. It’s a place where memories are made, talents are 
+        discovered, and the joy of being together is celebrated. This is The Eventure Company - where 
+        creativity, connection, and adventure meet.
+    </p>
+</main>
+
+<footer>
+    <label for="emailOptions">Contact Our Team</label>
+
+    <div class="dropdown-wrapper">
+        <select id="emailOptions" aria-label="Contact options" onchange="sendEmail(this.value)">
+            <option value="" disabled selected>How can we help?</option>
+            <option value="Request%20Information">Request Information</option>
+            <option value="Book%20a%20Private%20Party">Book a Private Party</option>
+            <option value="Payments%20and%20Fees">Payments and Fees</option>
+        </select>
+    </div>
+    <p>&copy; 2025 The Eventure Company</p>
+
+</footer>
+
+<script src="script.js">
+</script>
+
+</body>
+</html>
